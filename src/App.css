@@ -1,0 +1,24 @@
+.nav-container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(0, 255, 255, 0.801);
+  padding:10px;
+}
+.nav-right{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.nav-right img{
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+}
+.nav-left{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}

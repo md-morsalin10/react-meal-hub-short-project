@@ -1,0 +1,13 @@
+.card{
+    border: 2px solid cyan;
+    padding: 10px;
+    border-radius: 10px;
+}
+.btn{
+    padding: 10px;
+    background-color: aqua;
+    border: 2px skyblue;
+    border-radius: 10px;
+    margin-top: 10px;
+    font-weight: 600;
+}
